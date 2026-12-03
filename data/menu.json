@@ -1,0 +1,17 @@
+{
+  "categories": [
+    {
+      "category": "Movement",
+      "insertBefore": "Blocks",
+      "entries": [
+        {
+          "piece": "mod:movement-jump-pad",
+          "name": "Jump Pad",
+          "like": "#124|#67581667",
+          "costScale": 1.5,
+          "description": "Step on it and it launches you into the air and forward. Use it to switch between Low, Medium and High power. Hold the Glider and press C at the top to glide on. Costs 1.5x a Platform."
+        }
+      ]
+    }
+  ]
+}

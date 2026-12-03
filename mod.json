@@ -1,0 +1,25 @@
+{
+  "id": "movement-gear",
+  "name": "Movement Gear",
+  "version": "1.1.0",
+  "author": "Jacob Rasmussen",
+  "description": "Three hand-held gear items you craft at the Assembling Bench (Grappling Hook, Glider, Rangefinder), and a buildable Jump Pad with three power levels.",
+  "loaderApi": 3,
+  "minLoaderVersion": "0.8.0",
+  "singleplayerOnly": true,
+  "gameBuild": [
+    "be41d0ea44900656b1d3a60fe7a11c987a99dfae6a1a53f04749ef7200669d46"
+  ],
+  "entrypoint": "movementgear.MovementMod",
+  "data": {
+    "models": [
+      "data/models"
+    ],
+    "descriptors": [
+      "data/descriptors"
+    ],
+    "menu": [
+      "data/menu.json"
+    ]
+  }
+}
